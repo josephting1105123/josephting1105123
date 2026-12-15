@@ -11,10 +11,15 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
 </p>
 
-I design small tools under [Entropic Software Labs](https://entropicsoftwarelabs.com). Each one fixes one problem, runs on your device, and asks for no account.
+I design small tools under [Entropic Software Labs](https://entropicsoftwarelabs.com). Each one fixes one problem. None asks for an account, and most never touch a server.
 
-> [!NOTE]
-> **How these are built.** I decide what each tool should do and how it should work: the problem, the UX and the overall approach. For OffBridge that meant the connection strategy: transfer over the LAN when both devices share a network, and when they don't, go off-grid through SoftAP or through the hotspot one of the devices is already running. Claude (Anthropic's model) designed the cryptography and the protocol details, and writes and tests the code. I review it, test on real devices and ship.
+<p align="center">
+  <a href="https://josephting1105123.github.io/Card-Games/"><img src="https://img.shields.io/badge/Play_Card_Games-in_your_browser-22C55E?style=for-the-badge" alt="Play Card Games in your browser"></a>
+  <a href="https://entropicsoftwarelabs.com/quick-vote/"><img src="https://img.shields.io/badge/Run_a_poll-Quick_Vote-0EA5E9?style=for-the-badge" alt="Run a poll with Quick Vote"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.EntropicSoftwareLab.ClipboardShare"><img src="https://img.shields.io/badge/OffBridge-Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="OffBridge on Google Play"></a>
+</p>
+
+**Shipped so far:** five tools, OffBridge on Google Play with a Windows installer, and Schedule through 20 public releases.
 
 ## Projects
 
@@ -91,4 +96,8 @@ An unofficial Android companion for Universiti Malaya's Moodle. Filters each cou
 </tr>
 </table>
 
-<p align="center"><sub>More at <a href="https://entropicsoftwarelabs.com/projects/">entropicsoftwarelabs.com/projects</a></sub></p>
+## How I build
+
+I decide what each tool does and how it works, from the problem down to the UX. For OffBridge that meant the connection strategy: use the LAN when both devices share one, and otherwise go off-grid through SoftAP or a hotspot one of the devices already runs. Claude (Anthropic's model) designed the cryptography and protocol details, and writes and tests the code. I review it, test on real devices and ship.
+
+<p align="center"><sub>More at <a href="https://entropicsoftwarelabs.com/projects/">entropicsoftwarelabs.com/projects</a> · Found a bug or want a feature? Open an issue on that tool's repo.</sub></p>
